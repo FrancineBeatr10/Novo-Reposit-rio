@@ -1,0 +1,14 @@
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\bin\Debug\net8.0\Aula 11 - Array.exe
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\bin\Debug\net8.0\Aula 11 - Array.deps.json
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\bin\Debug\net8.0\Aula 11 - Array.runtimeconfig.json
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\bin\Debug\net8.0\Aula 11 - Array.dll
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\bin\Debug\net8.0\Aula 11 - Array.pdb
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.AssemblyInfoInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.AssemblyInfo.cs
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.csproj.CoreCompileInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.dll
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\refint\Aula 11 - Array.dll
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.pdb
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\Aula 11 - Array.genruntimeconfig.cache
+C:\Users\francine.bssilva\source\repos\Aula 11 - Array\obj\Debug\net8.0\ref\Aula 11 - Array.dll

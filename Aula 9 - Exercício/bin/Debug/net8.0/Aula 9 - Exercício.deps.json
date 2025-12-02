@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Aula 9 - Exercício/1.0.0": {
+        "runtime": {
+          "Aula 9 - Exercício.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Aula 9 - Exercício/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

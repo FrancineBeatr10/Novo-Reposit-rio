@@ -1,0 +1,14 @@
+C:\Users\francine.bssilva\source\repos\Aula 9\bin\Debug\net8.0\Aula 9.exe
+C:\Users\francine.bssilva\source\repos\Aula 9\bin\Debug\net8.0\Aula 9.deps.json
+C:\Users\francine.bssilva\source\repos\Aula 9\bin\Debug\net8.0\Aula 9.runtimeconfig.json
+C:\Users\francine.bssilva\source\repos\Aula 9\bin\Debug\net8.0\Aula 9.dll
+C:\Users\francine.bssilva\source\repos\Aula 9\bin\Debug\net8.0\Aula 9.pdb
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.AssemblyInfoInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.AssemblyInfo.cs
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.csproj.CoreCompileInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.dll
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\refint\Aula 9.dll
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.pdb
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\Aula 9.genruntimeconfig.cache
+C:\Users\francine.bssilva\source\repos\Aula 9\obj\Debug\net8.0\ref\Aula 9.dll

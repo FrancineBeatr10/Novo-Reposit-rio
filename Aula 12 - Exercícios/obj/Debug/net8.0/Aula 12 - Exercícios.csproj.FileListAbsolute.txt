@@ -1,0 +1,14 @@
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\bin\Debug\net8.0\Aula 12 - Exercícios.exe
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\bin\Debug\net8.0\Aula 12 - Exercícios.deps.json
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\bin\Debug\net8.0\Aula 12 - Exercícios.runtimeconfig.json
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\bin\Debug\net8.0\Aula 12 - Exercícios.dll
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\bin\Debug\net8.0\Aula 12 - Exercícios.pdb
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.AssemblyInfoInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.AssemblyInfo.cs
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.csproj.CoreCompileInputs.cache
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.dll
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\refint\Aula 12 - Exercícios.dll
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.pdb
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.genruntimeconfig.cache
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\ref\Aula 12 - Exercícios.dll
