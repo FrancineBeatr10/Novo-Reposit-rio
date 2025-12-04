@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aula 4 - GIT Hub", "Aula 4 - GIT Hub.csproj", "{8B968DD4-2E3A-4928-8508-57B477F21330}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B968DD4-2E3A-4928-8508-57B477F21330}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B968DD4-2E3A-4928-8508-57B477F21330}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B968DD4-2E3A-4928-8508-57B477F21330}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B968DD4-2E3A-4928-8508-57B477F21330}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85116A37-6F7F-435C-9BE9-DFF709D99CB6}
+	EndGlobalSection
+EndGlobal

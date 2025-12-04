@@ -12,3 +12,4 @@ C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\re
 C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.pdb
 C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.genruntimeconfig.cache
 C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\ref\Aula 12 - Exercícios.dll
+C:\Users\francine.bssilva\source\repos\Aula 12 - Exercícios\obj\Debug\net8.0\Aula 12 - Exercícios.sourcelink.json
